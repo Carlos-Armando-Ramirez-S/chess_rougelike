@@ -55,6 +55,7 @@
     <UnityVersion>6000.0.64f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.64f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -69,6 +70,7 @@
     <Compile Include="Assets\Scripts\Interfaz\ControladorNiveles.cs" />
     <Compile Include="Assets\Scripts\Managers\GestorTurnos.cs" />
     <Compile Include="Assets\Scripts\Interfaz\SaludScript.cs" />
+    <Compile Include="Assets\Scripts\Interfaz\DetectorHoverItems.cs" />
     <Compile Include="Assets\Scripts\dados\DadoFisico.cs" />
     <Compile Include="Assets\Scripts\ItemDataBase\ItemEscudo.cs" />
     <Compile Include="Assets\Scripts\Managers\GestorAmbientacion.cs" />
@@ -80,6 +82,7 @@
     <Compile Include="Assets\Scripts\EffectManager.cs" />
     <Compile Include="Assets\Scripts\Managers\GestorMovimiento.cs" />
     <Compile Include="Assets\Scripts\Interfaz\IndicadorAcumulacion.cs" />
+    <Compile Include="Assets\Scripts\Interfaz\filaitemprefab.cs" />
     <Compile Include="Assets\Scripts\piezas\Pieza.cs" />
     <Compile Include="Assets\Scripts\Interfaz\PausaScript.cs" />
     <Compile Include="Assets\Scripts\tablero\CrearCasillas.cs" />

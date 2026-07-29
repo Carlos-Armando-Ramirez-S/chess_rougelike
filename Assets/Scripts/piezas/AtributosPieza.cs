@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
-using UnityEngine.EventSystems; // <--- NECESARIO
+using UnityEngine.EventSystems; // Necesario para la UI
 
 public enum ColorPieza
 {
@@ -44,17 +44,15 @@ public class AtributosPieza : MonoBehaviour
 
     [Header("Inventario")]
     public List<ItemData> itemsEquipados = new List<ItemData>();
-    public int limiteItems = 4;
+    public int limiteItems = 4; // Usamos tu variable original
 
     [Header("Visual Item")]
     public GameObject iconoItemVisual; // Referencia al sprite 2D
 
     private void OnMouseDown()
     {
-        // --- AÑADE ESTA LÍNEA ---
         // Si el ratón está sobre algún elemento UI (Panel, Botón, Texto), salimos.
         if (EventSystem.current.IsPointerOverGameObject()) return;
-        // ------------------------
 
         if (GameManager.instance != null)
         {
@@ -66,6 +64,21 @@ public class AtributosPieza : MonoBehaviour
     public void SetIconoVisual(GameObject icono)
     {
         iconoItemVisual = icono;
+
+        // --- NUEVA LÓGICA DE CONEXIÓN ---
+        // Buscamos el script detector dentro del icono
+        DetectorHoverItems detector = icono.GetComponent<DetectorHoverItems>();
+        if (detector != null)
+        {
+            detector.miPieza = this; // Le decimos al icono: "Yo soy tu dueño"
+            Debug.Log($"[AtributosPieza] Detector configurado para {gameObject.name}");
+        }
+        else
+        {
+            Debug.LogError($"[AtributosPieza] El icono no tiene el script DetectorHoverItems adjunto.");
+        }
+        // --------------------------------
+
         iconoItemVisual.SetActive(false); // Empieza apagado
     }
 
@@ -84,6 +97,11 @@ public class AtributosPieza : MonoBehaviour
         if (iconoItemVisual != null)
         {
             iconoItemVisual.SetActive(true);
+            Debug.Log($"[AtributosPieza] Icono visual ACTIVADO para {gameObject.name}");
+        }
+        else
+        {
+            Debug.LogError($"[AtributosPieza] No hay icono visual asignado para {gameObject.name}");
         }
 
         Debug.Log($"<color=cyan>{gameObject.name} ha equipado: {nuevoItem.nombreItem} ({itemsEquipados.Count}/{limiteItems})</color>");

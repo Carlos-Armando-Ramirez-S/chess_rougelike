@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 270372198193185003}
   - component: {fileID: 8489580051374399898}
   - component: {fileID: 3593425473014010533}
+  - component: {fileID: 2450467082104273607}
+  - component: {fileID: 456737110059837868}
   m_Layer: 0
   m_Name: Prefab_IconoItem
   m_TagString: Untagged
@@ -100,3 +102,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 119f9e543c4c1934e922832cbb4bba43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!65 &2450467082104273607
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3113695844356509755}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.2, y: 1.3, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &456737110059837868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3113695844356509755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 522ef6ec5d838e047ba4414a8152ef64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  miPieza: {fileID: 0}
